@@ -1,0 +1,5 @@
+{
+  "name": "Sentinel Server Monitor",
+  "description": "A high-fidelity, real-time server health monitoring dashboard featuring AI-driven insights, live resource tracking (CPU, RAM, Disk), and traffic analysis for a 4-server cluster.",
+  "requestFramePermissions": []
+}
